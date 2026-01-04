@@ -104,11 +104,11 @@
         {
           "name": "sqflite_android_profile-1.0-javadoc.jar",
           "url": "sqflite_android_profile-1.0-javadoc.jar",
-          "size": 339851,
-          "sha512": "6e9fd97c3ee1d38c4b9f356370989187a70373a8bf822df773faf8f8c45fbc32da877b0e38c82ce1efc07a14898f444634cb16a04a4d86e23649b839e93973ab",
-          "sha256": "95977aa1f5ffe438d18c341262f2c68204dc118bf43a5b72a760725e2d19595b",
-          "sha1": "214f6ce63029b91be845067ba328fe08424a0bf9",
-          "md5": "fe6eab4d58607d5ca132da6a642b4ef0"
+          "size": 339847,
+          "sha512": "a3487817a545779a4cae0594e5c87b477a42e8f7d48ecc014f45ea7c1ecfd23671d67f5db051ea176b41637dab1b4d10ccbfe497732db2617eb895339f809c60",
+          "sha256": "ec0fbadc7ed06698ef85fbc624eec9f01d801775036e80ca8b21a48208fd343a",
+          "sha1": "c813866e483dfc6854f7a8784e005919a45b5d90",
+          "md5": "179993301ce10c53a4398189940fb85b"
         }
       ]
     }
