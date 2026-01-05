@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.it_nomads.fluttersecurestorage",
+    "module": "flutter_secure_storage_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-ddf47dd3ff96dbde6d9c614db0d7f019d7c7a2b7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_secure_storage_profile-1.0.aar",
+          "url": "flutter_secure_storage_profile-1.0.aar",
+          "size": 26335,
+          "sha512": "f79d75940cf24e80c656a457b301d6c5aac9ac1a5e839f28ec862378166ae921bfd83999554f065957f98f614367fd092a7c4ffd4540c4085b4e4cbe9c854429",
+          "sha256": "73839b3d82f393fcf53b4989e8b3f449ea5717bf1300d1f71a470d250c7ef50e",
+          "sha1": "3d4ccefb0b060c2a7a67e68ef0c746ca156a2686",
+          "md5": "16f2142bbcc49102f5593a2187432741"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-ddf47dd3ff96dbde6d9c614db0d7f019d7c7a2b7"
+          }
+        },
+        {
+          "group": "androidx.security",
+          "module": "security-crypto",
+          "version": {
+            "requires": "1.1.0-alpha06"
+          }
+        },
+        {
+          "group": "com.google.crypto.tink",
+          "module": "tink-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_secure_storage_profile-1.0.aar",
+          "url": "flutter_secure_storage_profile-1.0.aar",
+          "size": 26335,
+          "sha512": "f79d75940cf24e80c656a457b301d6c5aac9ac1a5e839f28ec862378166ae921bfd83999554f065957f98f614367fd092a7c4ffd4540c4085b4e4cbe9c854429",
+          "sha256": "73839b3d82f393fcf53b4989e8b3f449ea5717bf1300d1f71a470d250c7ef50e",
+          "sha1": "3d4ccefb0b060c2a7a67e68ef0c746ca156a2686",
+          "md5": "16f2142bbcc49102f5593a2187432741"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_secure_storage_profile-1.0-sources.jar",
+          "url": "flutter_secure_storage_profile-1.0-sources.jar",
+          "size": 12550,
+          "sha512": "a9840eeb6c3f3d795e8dd12b450e495e7b30ad9b738e6de0d064c3a552fefd29236cff77a59ce4e2b104363f3606e7edd463d9c203a94bcdcda994e71ab4c4ed",
+          "sha256": "a1ed0a9dacd7d9c956e34bb4adcc4178257f4f1937fd5bb5bc65ce002d2fe137",
+          "sha1": "3892d786a3a543a60bcca11fd644619ac5cf7ae9",
+          "md5": "e701504a88b239b46092c10f7a39e61f"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_secure_storage_profile-1.0-javadoc.jar",
+          "url": "flutter_secure_storage_profile-1.0-javadoc.jar",
+          "size": 307677,
+          "sha512": "2ac51f451519844b60b970154dd665de9bfc1ba4a0f7da7acb8e904d1a67678a3aa796bc0ace1881dac7701ec6f9a720b0999c3d2b779575b0f8f5e0929bbb0c",
+          "sha256": "6cdd28bee90bdd8ac4cfd624979de88ed4906fea2339f1db9251232e7188e416",
+          "sha1": "59605488bede2feeaeb53c519b70c46c7ad17eee",
+          "md5": "9cd108907f18bff373ee1dd6410e1d6c"
+        }
+      ]
+    }
+  ]
+}
