@@ -25,12 +25,13 @@ final _router = GoRouter(
               csId: 'XXX-XX',
               deviceId: 'XXXX',
               email: 'XXXXX',
-              environment: HostAppEnvironment.prod,//HostAppEnvironment.dev,
-              theme: HostAppTheme.system,//HostAppTheme.dark,HostAppTheme.light
+              environment: HostAppEnvironment.dev, //HostAppEnvironment.dev,
+              theme: HostAppTheme.system, //HostAppTheme.dark,HostAppTheme.light
               fcmToken: 'XXX',
               name: 'XXX',
               phoneNumber: 'XXX',
               token: '',
+              font: 'DM Sans',
             ),
           ),
         ),
