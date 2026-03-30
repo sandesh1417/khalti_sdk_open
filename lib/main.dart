@@ -16,26 +16,21 @@ final _router = GoRouter(
     GoRoute(
       path: '/',
       builder: (context, state) => const MyHomePage(title: 'Khalti Test App'),
-      routes: [
-        GoRoute(
-          path: 'capital-market',
-          name: 'capital-market',
-          builder: (context, state) => CapitalMarketWrapper(
-            userCredentials: HostAppCredentialModel(
-              csId: 'XXX-XX',
-              deviceId: 'XXXX',
-              email: 'XXXXX',
-              environment: HostAppEnvironment.dev, //HostAppEnvironment.dev,
-              theme: HostAppTheme.system, //HostAppTheme.dark,HostAppTheme.light
-              fcmToken: 'XXX',
-              name: 'XXX',
-              phoneNumber: 'XXX',
-              token: '',
-              font: 'DM Sans',
-            ),
-          ),
+    ),
+    GoRoute(
+      path: '/capital-market',
+      builder: (context, state) => CapitalMarketWrapper(
+        userCredentials: HostAppCredentialModel(
+          csId: '',
+          deviceId: '',
+          email: '',
+          environment: HostAppEnvironment.dev,
+          fcmToken: '',
+          name: '',
+          phoneNumber: '',
+          token: '',
         ),
-      ],
+      ),
     ),
   ],
 );

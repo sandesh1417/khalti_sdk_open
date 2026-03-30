@@ -15,7 +15,7 @@ dependencies:
   capital_market_package:
     git:
       url: https://gitlab+deploy-token-11147797:gldt-VFGDX1Bn3C5iryfPmLKW@gitlab.com/capitalmarket-group/capitalmarket-project.git
-      ref: v1.0.7.1
+      ref: v1.0.8.1
 
  
   go_router:

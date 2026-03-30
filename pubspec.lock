@@ -61,8 +61,8 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "v1.0.7.1"
-      resolved-ref: a109986a3ae79c88b9a16e84312cc46f2a2bc0ee
+      ref: "v1.0.8.1"
+      resolved-ref: b49fda94a93a54feb51a82918027cc7eadca67a7
       url: "https://gitlab+deploy-token-11147797:gldt-VFGDX1Bn3C5iryfPmLKW@gitlab.com/capitalmarket-group/capitalmarket-project.git"
     source: git
     version: "0.0.1"
